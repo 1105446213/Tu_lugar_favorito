@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Encuesta de Satisfacción - Comida Rápida</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff5f0;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(90deg, #ff6a00, #ffca00);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    form {
+      max-width: 800px;
+      margin: 20px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .pregunta {
+      margin-bottom: 25px;
+    }
+    .pregunta img {
+      width: 80px;
+      display: block;
+      margin-bottom: 10px;
+    }
+    .pregunta h3 {
+      margin: 5px 0 10px;
+      color: #ff6a00;
+    }
+    .opciones label {
+      display: block;
+      margin: 5px 0;
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #fafafa;
+    }
+    .opciones label:hover {
+      background: #ffe0b2;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      background: #ff6a00;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e55b00;
+    }
+    #resultado {
+      margin-top: 15px;
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍔 Encuesta de Satisfacción 🍟</h1>
+    <p>Tu opinión nos ayuda a mejorar 🚀</p>
+  </header>
+
+  <form id="formEncuesta">
+    
+    <div class="pregunta">
+      <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Hamburguesa">
+      <h3>1. ¿Qué tan satisfecho/a estás con el sabor de tu comida?</h3>
+      <div class="opciones">
+        <label><input type="radio" name="sabor" value="Excelente" required> Excelente 😋</label>
+        <label><input type="radio" name="sabor" value="Bueno"> Bueno 🙂</label>
+        <label><input type="radio" name="sabor" value="Regular"> Regular 😐</label>
+        <label><input type="radio" name="sabor" value="Malo"> Malo 😞</label>
+      </div>
+    </div>
+
+    <div class="pregunta">
+      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="Papas fritas">
+      <h3>2. ¿Qué te pareció el tiempo de espera?</h3>
+      <div class="opciones">
+        <label><input type="radio" name="tiempo" value="Muy rápido" required> Muy rápido ⏱️</label>
+        <label><input type="radio" name="tiempo" value="Aceptable"> Aceptable 👍</label>
+        <label><input type="radio" name="tiempo" value="Lento"> Lento 😕</label>
+        <label><input type="radio" name="tiempo" value="Muy lento"> Muy lento 😡</label>
+      </div>
+    </div>
+
+    <div class="pregunta">
+      <img src="https://cdn-icons-png.flaticon.com/512/3075/3075974.png" alt="Postre">
+      <h3>3. ¿Probaste algún postre? ¿Cómo lo calificarías?</h3>
+      <div class="opciones">
+        <label><input type="radio" name="postre" value="Delicioso" required> Delicioso 🍨</label>
+        <label><input type="radio" name="postre" value="Normal"> Normal 🙂</label>
+        <label><input type="radio" name="postre" value="No me gustó"> No me gustó 👎</label>
+        <label><input type="radio" name="postre" value="No probé"> No probé ❌</label>
+      </div>
+    </div>
+
+    <div class="pregunta">
+      <img src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png" alt="Atención">
+      <h3>4. ¿Cómo calificas la atención del personal?</h3>
+      <div class="opciones">
+        <label><input type="radio" name="atencion" value="Excelente" required> Excelente 😃</label>
+        <label><input type="radio" name="atencion" value="Buena"> Buena 🙂</label>
+        <label><input type="radio" name="atencion" value="Regular"> Regular 😐</label>
+        <label><input type="radio" name="atencion" value="Mala"> Mala 😡</label>
+      </div>
+    </div>
+
+    <div class="pregunta">
+      <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="Calidad-precio">
+      <h3>5. ¿La relación calidad-precio te parece adecuada?</h3>
+      <div class="opciones">
+        <label><input type="radio" name="valor" value="Muy buena" required> Muy buena 💰</label>
+        <label><input type="radio" name="valor" value="Buena"> Buena 👍</label>
+        <label><input type="radio" name="valor" value="Regular"> Regular 😐</label>
+        <label><input type="radio" name="valor" value="Mala"> Mala 👎</label>
+      </div>
+    </div>
+
+    <div class="pregunta">
+      <img src="https://cdn-icons-png.flaticon.com/512/1159/1159633.png" alt="Recomendación">
+      <h3>6. ¿Nos recomendarías a tus amigos?</h3>
+      <div class="opciones">
+        <label><input type="radio" name="recomendarias" value="Sí" required> Sí 😍</label>
+        <label><input type="radio" name="recomendarias" value="No"> No 😞</label>
+      </div>
+    </div>
+
+    <div class="pregunta">
+      <img src="https://cdn-icons-png.flaticon.com/512/3022/3022254.png" alt="Comentarios">
+      <h3>7. Déjanos tus comentarios adicionales</h3>
+      <textarea name="comentarios" rows="4" style="width:100%;padding:10px;border-radius:10px;"></textarea>
+    </div>
+
+    <button type="submit">Enviar Encuesta ✅</button>
+    <div id="resultado"></div>
+  </form>
+
+  <script>
+    document.getElementById('formEncuesta').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const data = new FormData(this);
+      const payload = {};
+      for (const [key, value] of data.entries()) {
+        if (payload[key]) {
+          if (Array.isArray(payload[key])) {
+            payload[key].push(value);
+          } else {
+            payload[key] = [payload[key], value];
+          }
+        } else {
+          payload[key] = value;
+        }
+      }
+      try {
+        const res = await fetch('/responder', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const json = await res.json();
+        document.getElementById('resultado').textContent = "✅ " + json.mensaje;
+        this.reset();
+      } catch (err) {
+        document.getElementById('resultado').textContent = "❌ Error al enviar.";
+      }
+    });
+  </script>
+</body>
+</html>
+
